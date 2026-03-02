@@ -1,0 +1,989 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./moon/style.css">
+</head>
+<body>
+    <style>
+        .container{
+            width: 1440px;
+            height: 6411px;
+            background-color: white;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+
+        }
+        .item{
+            width: 1440px;
+            height: 90px;
+            background-color: white;
+            position: absolute;
+            display: flex;
+            justify-content: space-around;
+            
+
+        }
+        .box{
+            width: 500px;
+            height: 90px;
+            background-color: white;
+            color: black;
+            font-size: 20px;
+            margin-top: 40px;
+            
+
+        }
+        .box1{
+            width: 500px;
+            height: 90px;
+            background-color: white;
+            display: flex;
+            justify-content: space-between;
+        }
+        .item1{
+            width: 70px;
+            height: 50px;
+            background-color: white;
+            font-size: 15px;
+            margin-top: 40px;
+            
+        }
+        .item2{
+            width: 90px;
+            height: 30px;
+            background-color: black;
+            border-radius: 10px;
+            color: white;
+            font-size: 15px;
+            margin-top: 40px;
+
+        }
+        .item3{
+            width: 1440px;
+            height: 720px;
+            background-color: wheat;
+            position: absolute;
+            margin-top: 90px;
+            
+        }
+        .box2{
+            width: 570px;
+            height: 520px;
+            background-color: wheat;
+            color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            margin-top: 90px;
+            
+        }
+        .box4{
+            width: 400px;
+            height: 200px;
+            color: black;
+            font-size: 65px;
+            position: absolute;
+            top: 100px;
+            margin-left: 200px;
+        }
+        .box3{
+            width: 200px;
+            height: 20px;
+            color: black;
+            font-size: 15px;
+            position: absolute;
+            top: 60px;
+        }
+        .box5{
+            width: 200px;
+            height: 20px;
+            color: black;
+            font-size: 15px;
+            position: absolute;
+            top: 330px;
+        }
+        .box6{
+            width: 200px;
+            height: 20px;
+            color: black;
+            font-size: 15px;
+            position: absolute;
+            top: 530px;
+        }
+        .box7{
+            width: 720px;
+            height: 720px;
+            background-image: url(./86e202f8ed18fd135607b49851b67003768c4d38\ \(1\).jpg);
+            position: absolute;
+            top: 0px;
+            left: 720px;
+
+        }
+        .item4{
+            width: 1440px;
+            height: 900px;
+            background-color: white;
+            position: relative;
+            top: 815px;
+            
+            display: flex;
+            justify-content: space-around;
+            position: relative;
+        }
+        .box8{
+            width: 620px;
+            height: 700px;
+            background-color: white;          
+            margin-top: 100px;
+            display: flex;
+            justify-content: flex-end;
+            color: black;
+            
+            font-size: 30px;
+        }
+        .box9{
+            width: 620px;
+            height: 700px;
+            background-color: white;
+            margin-top: 100px;
+            
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        .box10{
+            width: 625px;
+            height: 100px;
+            position: absolute;
+            background-color: white;
+            top: 600px;
+            left: 0px;
+            display: flex;
+            justify-content: space-between;
+            
+        }
+        .box11{
+            width: 85px;
+            height: 85px;
+            background-color: white;
+            background-image: url(./34adf54180c31b1bb2768da9a001c3aebc376085.jpg);
+            background-size: contain;
+            border-radius: 50%;
+        }
+        .item5{
+            width: 1440px;
+            height: 600px;
+            background-image: url(./ff298ee4d520efb5d0f9fde008d562b8483f4aa4.jpg);
+            background-size: cover;
+           
+            position: relative;
+            top: 815px;
+            right: 0px;
+        }
+        .box12{
+            position: absolute;
+            top: 200px;
+            right: 50px;
+            font-size: 20px;
+            color: black;
+
+
+        }
+        .item6{
+            width: 1440px;
+            height: 800px;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+            position: relative;
+            flex-direction: column;
+            top: 810px;
+        }
+        .box13{
+            width: 1240px;
+            height: 200px;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            
+        }
+        .box14{
+            width: 1240px;
+            height: 200px;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            
+            
+
+
+        }
+        .box15{
+            width: 1240px;
+            height: 100px;
+            color: black;
+            font-size: 10px;
+            
+            margin-left: 620px;
+        }
+        .box16{
+            width: 1240px;
+            height: 100px;
+            color: black;
+            font-size: 40px;
+            
+            margin-left: 550px;
+        }
+        .box26{
+            width: 1240px;
+            height: 600px;
+            background-color: white;
+            display: flex;
+            justify-content: flex-start;
+            
+        }
+        .box17{
+            width: 415px;
+            height: 410px;
+            background-color: white;
+            display: flex;
+            
+            flex-direction: column;
+            margin-top: 15%;
+        }
+        .lew{
+            border-radius: 50%;
+            width: 100px;
+            margin: 10px;
+            height: 100px;
+            background-color: black;
+            color: white;
+            margin-left: 40%;
+        }
+        .box27{
+            text-align: center;
+        }
+        .box18{
+            width: 415px;
+            height: 410px;
+            background-color: white;
+            display: flex;
+            
+            flex-direction: column;
+            margin-top: 15%;
+        }
+        .box19{
+            width: 415px;
+            height: 410px;
+            background-color: white;
+            display: flex;
+            
+            flex-direction: column;
+            margin-top: 15%;
+        }
+         .lew1{
+            border-radius: 50%;
+            width: 100px;
+            margin: 10px;
+            height: 100px;
+            background-color: black;
+            color: white;
+            margin-left: 40%;
+        }
+         .lew2{
+            border-radius: 50%;
+            width: 100px;
+            margin: 10px;
+            height: 100px;
+           background-color: black;
+            color: white;
+            margin-left: 40%;
+        }
+        .box24{
+            text-align: center;
+        }
+        .box25{
+            text-align: center;
+        }
+        .item7{
+            width: 1440;
+            height: 600px;
+            background-image: url(db90cb8a83188071bfa87f2906c6738024caa5cc.jpg);
+            background-size: cover;
+            position: relative;
+            top: 810px;
+        }
+        .item8{
+            width: 1440px;
+            height: 410px;
+            background-color: dimgrey;
+            
+            position: relative;
+            top: 810px;
+        }
+        .box28{
+            width: 600px;
+            height: 410px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            position: absolute;
+        
+
+            
+        }
+        .box29{
+            width: 720px;
+            height: 410px;
+            color: white;
+            
+            display: flex;
+            
+            justify-content: space-around;
+            position: absolute;
+            margin-left: 720px;
+            top: 100px;
+        }
+        .WER{
+            font-size: 25PX;
+            top: 100px;
+            position: absolute;
+            margin-left: 150px;
+        }
+        .wer2{
+            margin-left: 270px;
+            font-size: 10px;
+        }
+        .wer1{
+            font-size: 10px;
+            position: absolute;
+            top: 90px;
+        }
+        
+        .box30{
+            width: 720px;
+            height: 410px;
+            margin-top: 10px;
+            
+        }
+        .box31{
+            width: 720px;
+            height: 410px;
+            margin-top: 10px;
+            
+        }
+        .wer3{
+            font-size: 20px;
+            margin-bottom: 85px;
+
+        }
+        .wer4{
+            font-size: 20px;
+            
+        }
+        .wer5{
+            font-size: 20px;
+            margin-bottom: 85px;
+            
+        }
+        .wer6{
+            font-size: 20px;
+            
+        }
+        .laq{
+            width: 520px;
+            height: 100px;
+            background-color: white;
+        }
+        .laq1{
+            font-size: 15px;
+            color: black;
+        }
+        .laq2{
+            font-size: 10px;
+            color: #ccc;
+        }
+        .item9{
+            width: 1440px;
+            height: 600px;
+            background-color: white;
+            background-image: url(./65c46a2c18cda09f1878d5bdaf795e61b90c51ab.jpg);
+            background-size: contain;
+            display: flex;
+            align-items: center;
+            position: relative;
+            top: 810px;
+        }
+        .box32{
+            width: 290px;
+            height: 80px;
+            display: flex;
+            flex-direction: column;
+            margin-left: 100px;
+        }
+        .laq3{
+            font-size: small;
+        }
+        .item10{
+            width: 1440px;
+            height: 920px;
+            background-color: white;
+            position: relative;
+            top: 810px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .box33{
+            width: 1200px;
+            height: 200px;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+        }
+        .box34{
+            width: 1200px;
+            height: 500px;
+            background-color: white;
+            display: flex;
+            justify-content: space-around;            
+        }
+        .laq4{
+            font-size: 30px;
+            
+        }
+        .laq5{
+            font-size: 10px;
+            
+        }
+        .box35{
+            width: 500px;
+            height: 200px;
+        }
+        .box36{
+            width: 385px;
+            height: 500px;
+            background-image: url(./8ea46d085bc39f04f5d56d61aadb618a9c770b50.jpg);
+            background-size: cover;
+        }
+        .box38{
+            width: 385px;
+            height: 500px;
+            background-image: url(./22316ce24797e0560fa8fc7ccbe6ec24a4b24eb9.jpg);
+            background-size: cover;
+        }
+        .box37{
+            width: 385px;
+            height: 500px;
+            background-image: url(./18f2dd79eadc0f281d0e2dc220e1fa96d84fb1f9.jpg);
+            background-size: cover;
+        }
+        .item11{
+            width: 1440px;
+            height: 800px;
+            background-color: white;
+            position: relative;
+            top: 810px;
+            display: flex;
+            justify-content: center;
+            align-items: center;  
+            
+        }
+        .box39{
+            width: 1200px;
+            height: 600px;
+            background-color: white;
+           
+        }
+        .box40{
+            width: 350px;
+            height: 625px;
+            background-color: white;
+            position: absolute;
+            top: 100px;
+            color: black;
+            
+        }
+        .laq6{
+            font-size: 30px;
+        }
+        .laq7{
+            font-size: small;
+        }
+        .laq8{
+            font-size: small;
+            margin-top: 100px;
+        }
+        .box41{
+            width: 400px;
+            height: 625px;
+            background-color: white;
+            background-size: cover;
+            position: absolute;
+            left: 520px;
+            
+            
+        }
+        .box42{
+            width: 400px;
+            height: 625px;
+            background-color: white;
+            background-size: cover;
+            position: absolute;
+            left: 915px;
+            display: flex;
+            justify-content: flex-start;
+            flex-direction: column;
+
+        }
+        .box43{
+            width: 400px;
+            height: 200px;
+            display: flex;
+            justify-content: flex-start;
+            
+        }
+         .box44{
+            width: 400px;
+            height: 200px;
+            display: flex;
+            justify-content: flex-start;
+            
+        }
+         .box45{
+            width: 400px;
+            height: 200px;
+            display: flex;
+            justify-content: flex-start;
+        }
+        .laq9{
+            font-size: 10px;
+            position: absolute;
+            top: 30px;
+            left: 90px;
+        }
+        .box46{
+            width: 85px;
+            height: 85px;
+            background-image: url(./34adf54180c31b1bb2768da9a001c3aebc376085.jpg);
+            background-size: cover;
+            border-radius: 50%;
+        }
+        .box47{
+            width: 85px;
+            height: 85px;
+            background-image: url(./33ba17243758a31980e7425197fc9bda6b26b3cc.jpg);
+            background-size: cover;
+            border-radius: 50%;
+            position: relative;
+
+        }
+        .box48{
+            width: 85px;
+            height: 85px;
+            background-image: url(./b72a4a1147cff5a0f258ddafb8e6c755227ac203.jpg);
+            background-size: cover;
+            border-radius: 50%;
+            position: relative;
+        }
+        .laq12{
+            margin-left: 90px;
+            position: absolute;
+            top: 200px;
+            font-size: 20px;
+        }
+        .laq13{
+            margin-left: 90px;
+            position: absolute;
+            top: 430px;
+            font-size: 10px;
+        }
+        .laq14{
+            margin-left: 90px;
+            position: absolute;
+            top: 230px;
+            font-size: 10px;
+
+        }
+        .laq15{
+            margin-left: 85px;
+            position: absolute;
+            top: 400px;
+            font-size: 20px;        
+        }
+        .box49{
+            width: 85px;
+            height: 85px;
+            background-image: url(./594f932ae5dea968439ff15490ab39ba9bc137d4.jpg);
+            border-radius: 50%;
+            background-size: cover;
+            position: relative;
+        }
+        .box50{
+            width: 85px;
+            height: 85px;
+            background-image: url(./da5f0b8f507f10653dfd05ed9854eddd6746dd00.jpg);
+            border-radius: 50%;
+            background-size: cover;
+            position: relative;
+        }
+        .laq17{
+            margin-left: 90px;
+            position: absolute;
+            top: 0px;
+            font-size: 20px;
+        }
+        .laq18{
+            margin-left: 90px;
+            position: absolute;
+            top: 40px;
+            font-size: 10px;
+        }
+        .laq19{
+            margin-left: 90px;
+            position: absolute;
+            top: 200px;
+            font-size: 20px;
+        }
+        .laq20{
+            margin-left: 90px;
+            position: absolute;
+            top: 240px;
+            font-size: 10px;
+        }
+        .box51{
+            width: 400px;
+            height: 200px;
+            display: flex;
+            justify-content: flex-start;
+
+        }
+        .box52{
+            width: 400px;
+            height: 200px;
+             display: flex;
+            justify-content: flex-start;
+        }
+        .item12{
+            width: 1440px;
+            height: 310px;
+            background-color: #cec4bc;
+            position: relative;
+            top: 760px;
+        }
+        .box53{
+            width:  720px;
+            height: 310px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .box54{
+            width:  720px;
+            height: 310px;
+            margin-left: 685px;
+            position: absolute;
+            top: 0px;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .box55{
+            width: 520px;
+            height: 100px;
+            
+        }
+         .box56{
+            width: 520px;
+            height: 100px;
+            
+        }
+        .laq30{
+            font-size: 10px;
+            position: absolute;
+            top: 100px;
+            left: 100px;
+            
+
+        }
+        .laq31{
+            font-size: 40px;
+            position: absolute;
+            top: 100px;
+            left: 100px;
+            display: flex;
+            flex-direction: column;
+            
+        }
+        .laq32{
+            font-size: 10px;
+            position: absolute;
+            top: 130px;
+            left: 430px;
+            display: flex;
+            justify-content: center;
+            margin-right: 100px;            
+        }
+        .laq35{
+            font-size: 40px;
+            position: absolute;
+            top: 130px;
+            left: 100px;
+            display: flex;
+            flex-direction: column;
+            
+        }
+        .item13{
+            width: 1440px;
+            height: 200px;
+            position: relative;
+            top: 760px;
+            
+            
+        }
+        .box57{
+            width: 720px;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+           
+        }
+        .box58{
+            width: 720px;
+            height: 200px;
+            position: absolute;
+           left: 720px;
+           
+           top: 0px;
+        }
+        .box60{
+            width: 576px;
+            height: 115px;
+            
+        }
+        .laq39{
+            font-size: 15px;
+        }
+        .laq36{
+            font-size: 5px;
+        }
+        .laq37{
+            font-size: 5px;
+        }
+        .box62{
+            width: 25px;
+            height: 25px;
+            background-image: url(./Без\ названия\ \(4\).jpg);
+            background-size: cover;
+            color: black;
+            background-color: black;
+        }
+        </style>
+
+    <div class="container">
+        <div class="item">
+            <div class="box">Wishbone+partners</div>
+            <div class="box1">
+                
+                    <div class="div item1">Projects</div>
+                    <div class="div item1">About</div>
+                    <div class="div item1">News</div>
+                    <div class="div item1">Team</div>
+                    <div class="div item1">contact</div>
+                    <div class="div item2">Get template</div>
+                
+            </div>
+        </div>
+        <div class="item3">
+            <div class="box2">
+                <div class="box3">Wishbone+partners</div>
+                <div class="box4">The home of beautiful architecture</div>
+                <div class="box5">Далеко-далеко за словесными горами в стране гласных и согласных живут рыбные тексты. Буквоград приставка точках ведущими, ты большого запятой она даже вопрос запятых составитель продолжил, то вскоре о бросил, буквенных если вопроса! </div>
+                <div class="box6">Read more</div>
+            </div>
+            <div class="box7"></div>
+        </div>
+        <div class="item4">
+            <div class="box8">Our firlm</div>
+            <div class="box9">
+                <p>Далеко-далеко, за словесными горами в стране гласных и согласных живут рыбные тексты. Дал они имеет возвращайся ты алфавит, несколько диких. Назад, переписывается. Осталось алфавит ее знаках предупредила вдали, которое переписали над имени рекламных дал собрал эта оксмокс безопасную ipsum до прямо силуэт встретил! Города пунктуация большой составитель которое которой, заманивший журчит. Ты?</p>
+                <p>Далеко-далеко, за словесными горами в стране гласных и согласных живут рыбные тексты. Дал они имеет возвращайся ты алфавит, несколько диких. Назад, переписывается. Осталось алфавит ее знаках предупредила вдали, которое переписали над имени рекламных дал собрал эта оксмокс безопасную ipsum до прямо силуэт встретил! Города пунктуация большой составитель которое которой, заманивший журчит. Ты?</p>
+                <p>Далеко-далеко, за словесными горами в стране гласных и согласных живут рыбные тексты. Дал они имеет возвращайся ты алфавит, несколько диких. Назад, переписывается. Осталось алфавит ее знаках предупредила вдали, которое переписали над имени рекламных дал собрал эта оксмокс безопасную ipsum до прямо силуэт встретил! Города пунктуация большой составитель которое которой, заманивший журчит. Ты?</p>
+                <div class="box10">
+                    <div class="box11"></div>
+                    <div class="laq">
+                        <p class="laq1">stephen collien</p>
+                        <p class="laq2">senior partner</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="item5">
+            <div class="box12">
+                         <p>REEDING HOUSE</p>
+                        <P>Далеко-далеко за словесными горами в стране гласных.</P>
+                        <p>Далеко-далеко, за словесными.</p>
+            </div>
+        </div>
+        <div class="item6">
+            <div class="box13">
+                <div class="box14">
+                    <div class="box15">OUR PROCESS</div>
+                    <div class="box16">How we do what do.</div>
+                </div>
+                 
+            </div>
+            <div class="box26">
+                 <div class="box17">
+                    <span class="icon-pen lew"></span>
+                    <div class="box21">
+                        <div class="box27">Sketcning</div>
+                        <div class="box27">Далеко-далеко за словесными горами в стране гласных и согласных живут рыбные тексты. Это жаренные путь домах он прямо языкового от всех предупредила текста великий страна оксмокс над дороге, до даже, что залетают наш?</div>
+                        
+                    </div>
+                  </div>
+                  <div class="box18">
+                    <span class="icon-office lew1"></span>
+                    <div class="box22">
+                        <div class="box24">Finalizing</div>
+                        <div class="box24">Далеко-далеко за словесными горами в стране гласных и согласных живут рыбные тексты. Это жаренные путь домах он прямо языкового от всех предупредила текста великий страна оксмокс над дороге, до даже, что залетают наш?</div>
+                    </div>
+                  </div>
+                  <div class="box19">
+                    <span class="icon-home lew2"></span>
+                    <div class="box23">
+                        <div class="box25">Building</div>
+                        <div class="box25">Далеко-далеко за словесными горами в стране гласных и согласных живут рыбные тексты. Это жаренные путь домах он прямо языкового от всех предупредила текста великий страна оксмокс над дороге, до даже, что залетают наш?</div>
+                    </div>
+                  </div>
+                </div>
+        </div>
+        <div class="item7"></div>
+        <div class="item8">
+            <div class="box28">
+                <p class="wer1">PRIOR CLIENT</p>
+                <P class="WER">HAPPY CUSTOMERS</P>
+                <P class="wer2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odit, tempore laudantium blanditiis nulla, doloribus obcaecati dolore alias omnis neque earum beatae harum sit cum ad sed ducimus sunt suscipit explicabo.</P>
+            </div>
+            <div class="box29">
+                <div class="box30">
+                    <p class="wer3">Hill Hayes</p>
+                    <p class="wer4">RIKSGANSE</p>
+                </div>
+                <div class="box31">
+                    <p class="wer5">Studio</p>
+                    <p class="wer6">CHilIndustries</p>
+                </div>
+            </div>
+            
+            
+        </div>
+        <div class="item9">
+            <div class="box32">
+                <p class="laq3">THE SWIRLING STAIRCASE</p>
+                <P class="laq3">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eos, quaerat!</P>
+            </div>
+        </div>
+        <div class="item10">
+            <div class="box33">
+                <div class="box35">
+                     <p class="laq4">Featyred projects</p>
+                <p class="laq5">Далеко-далеко за словесными горами в стране гласных и согласных живут рыбные тексты. Встретил свое океана скатился семь?</p>
+                </div>
+            </div>
+            <div class="box34">
+                <div class="box36"></div>
+                <div class="box37"></div>
+                <div class="box38"></div>
+            </div>
+        </div>
+        <div class="item11">
+            <div class="box39">
+                <div class="div box40">
+                    <p class="laq6">Meet our team</p>
+                    <p class="laq7">Далеко-далеко за словесными горами в стране гласных и согласных живут, рыбные тексты. Она снова бросил прямо решила алфавит сбить, образ рыбными заманивший.</p>
+                    <p class="laq8">see team</p>
+                </div>
+                <div class="div box41">
+                    <div class="box43">
+                        <div class="box46"></div>
+                          <p class="laq1">stephen collien</p>
+                        <p class="laq9">senior partner</p>
+                    </div>
+                    <div class="box44">
+                        <div class="box47"></div> 
+                        <p class="laq12">Ferris Wonder</p>
+                        <p class="laq14">senior partner</p> 
+                    </div>
+                    <div class="box45">
+                        <div class="box48"></div>
+                        <p class="laq15">Niko Ferry</p>
+                        <p class="laq13">Partner</p>
+                    </div>
+                </div>
+                <div class="div box42">
+                    <div class="box51">
+                        <div class="box49"></div>
+                    <p class="laq17">Nolan Peters</p>
+                    <p class="laq18">Assaciate</p>
+                    </div>
+                     <div class="box52">
+                        <div class="box50"></div>
+                    <p class="laq19">Aria Stone</p>
+                    <p class="laq20">Senior Partner</p>
+                    </div>
+                   
+                    
+                </div>
+            </div>
+        </div>
+        <div class="item12">
+            <div class="box53">
+                <div class="box55">
+                    <p class="laq30">Get in touch</p>
+                    <p class="laq31">
+                        <p class="laq31">Think we would be a good fit </p>
+                        <p class="laq35">for your next project?</p>
+                    </p>
+                </div>
+            </div>
+            <div class="box54">
+                <div class="box56">
+                    <p class="laq32">Get in touch</p>
+                    
+                    
+                </div>
+            </div>
+        </div>
+        <div class="item13">
+            <div class="box57">
+                <div class="box60">
+                    <p class="laq39">Wishbone+partners</p>
+                    <p class="laq36">Powered by Webflow</p>
+                    <p class="laq37">All right reserved Wishbone+partners, Inc Licensing</p>
+                </div>
+            </div>
+            <div class="box58">
+                <div class="box61">
+                    <div class="box62"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
